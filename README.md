@@ -8,3 +8,5 @@ This is my first git project
 It is very useful for devops
 
 test is going on
+
+the staging is going on
